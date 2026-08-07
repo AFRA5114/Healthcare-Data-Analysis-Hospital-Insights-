@@ -1,4 +1,3 @@
-# 🏥 Healthcare Data Analysis Project
 
 ### 📊 Hospital Insights using EDA & Machine Learning
 
